@@ -1,0 +1,15 @@
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\bin\Debug\net10.0\semestralni-projekt.exe
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\bin\Debug\net10.0\semestralni-projekt.deps.json
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\bin\Debug\net10.0\semestralni-projekt.runtimeconfig.json
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\bin\Debug\net10.0\semestralni-projekt.dll
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\bin\Debug\net10.0\semestralni-projekt.pdb
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\obj\Debug\net10.0\semestralni-projekt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\obj\Debug\net10.0\semestralni-projekt.AssemblyInfoInputs.cache
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\obj\Debug\net10.0\semestralni-projekt.AssemblyInfo.cs
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\obj\Debug\net10.0\semestralni-projekt.csproj.CoreCompileInputs.cache
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\obj\Debug\net10.0\semestralni-projekt.sourcelink.json
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\obj\Debug\net10.0\semestralni-projekt.dll
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\obj\Debug\net10.0\refint\semestralni-projekt.dll
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\obj\Debug\net10.0\semestralni-projekt.pdb
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\obj\Debug\net10.0\semestralni-projekt.genruntimeconfig.cache
+C:\Projekty\github-om-is-2026-sk1-semestralni-projekt\semestralni-projekt\obj\Debug\net10.0\ref\semestralni-projekt.dll
